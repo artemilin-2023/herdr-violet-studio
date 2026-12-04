@@ -13,6 +13,26 @@ Violet Studio is a Herdr desktop layout inspired by Visual Studio and VS Code. I
 
 The left rail opens **Files**, **Search**, and **Changes**. Changes groups files by folder and stage state, with repository tabs above it. Use the refresh button to discover new repositories and the gear to choose which ones appear. In the focused change tree, use **↑ / ↓** to change files, **Enter** to stage or unstage, and **Delete** to open the discard confirmation for a supported unstaged file. In the diff, select individual changed lines or hover over a change group for its actions.
 
+## Screenshots
+
+### File preview
+
+Browse the folder tree and read a file in a syntax-highlighted tab. The preview shows the current encoding.
+
+![File tree with open tabs and a TypeScript preview](docs/screenshots/file-preview.png)
+
+### Workspace search
+
+Search file contents with include and exclude globs. Matches are grouped by file and open at the matching line.
+
+![Workspace search for magnitude with highlighted matches across four files](docs/screenshots/file-search.png)
+
+### Compact sidebar
+
+Collapse the right sidebar to keep the space shortcuts visible while giving split terminals more room.
+
+![Two terminal panes beside a compact rail with three space shortcuts](docs/screenshots/compact-sidebar.png)
+
 ## Themes only
 
 Copy any of these JSON files from [`themes/`](themes/) into your Herdr profile’s `themes/` folder, then choose it in **Settings → Look**. The themes work independently of the layout.
