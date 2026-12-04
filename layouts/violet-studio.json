@@ -1,0 +1,333 @@
+{
+  "id": "root",
+  "title": "Violet Studio",
+  "preview": "layouts/violet-studio.svg",
+  "cloned_from": {
+    "name": "main",
+    "version": "0.1.18"
+  },
+  "options": {
+    "pane_gaps": {
+      "kind": "choice",
+      "label": "Pane gaps",
+      "description": "Open Terminal and split a pane to see the spacing.",
+      "default": "8",
+      "choices": [
+        { "value": "0", "label": "Off" },
+        { "value": "4", "label": "4" },
+        { "value": "8", "label": "8" },
+        { "value": "12", "label": "12" }
+      ],
+      "set": {
+        "0": { "main": { "content": { "pane": { "gap": 0 } } } },
+        "4": { "main": { "content": { "pane": { "gap": 4 } } } },
+        "8": { "main": { "content": { "pane": { "gap": 8 } } } },
+        "12": { "main": { "content": { "pane": { "gap": 12 } } } }
+      }
+    },
+    "dim_inactive_panes": {
+      "kind": "switch",
+      "label": "Dim inactive panes",
+      "description": "Open Terminal and split a pane. Panes without focus will dim when this is on.",
+      "default": false,
+      "set": {
+        "on": { "main": { "content": { "pane": { "veil": 0.35 } } } }
+      }
+    },
+    "pane_header_program_background": {
+      "kind": "switch",
+      "label": "Match fullscreen program background",
+      "description": "The pane header follows the background of fullscreen programs with a solid color. This applies in Terminal, including with a single pane.",
+      "default": true,
+      "set": {
+        "off": { "main": { "content": { "pane": { "header": { "program_background": false } } } } }
+      }
+    },
+    "space_marks": {
+      "kind": "choice",
+      "label": "Space marks",
+      "default": "letters",
+      "choices": [
+        { "value": "letters", "label": "Letters" },
+        { "value": "dots", "label": "Color dots" }
+      ]
+    }
+  },
+  "type": "column",
+  "children": [
+    {
+      "id": "window-header",
+      "type": "row",
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "content": {
+            "mod": "workspace-brand-left"
+          },
+          "size": {
+            "px": 176
+          },
+          "window_drag": true
+        },
+        {
+          "id": "tabs",
+          "type": "block",
+          "content": {
+            "mod": "tabs-activity"
+          },
+          "window_drag": true
+        }
+      ],
+      "size": {
+        "px": 43
+      },
+      "resizable": false
+    },
+    {
+      "id": "workspace-body",
+      "type": "row",
+      "children": [
+        {
+          "id": "activity-rail",
+          "type": "block",
+          "content": {
+            "mod": "tabs-activity",
+            "props": {
+              "mode": "activity-rail"
+            }
+          },
+          "size": {
+            "px": 44
+          },
+          "min": 44,
+          "max": 44,
+          "resizable": false
+        },
+        {
+          "id": "work",
+          "type": "column",
+          "children": [
+            {
+              "id": "file-tabs",
+              "type": "block",
+              "content": {
+                "mod": "files-material",
+                "props": {
+                  "mode": "tabs"
+                }
+              },
+              "size": {
+                "px": 43
+              }
+            },
+            {
+              "id": "work-body",
+              "type": "row",
+              "children": [
+                {
+                  "id": "panel",
+                  "type": "column",
+                  "background": "background",
+                  "children": [
+                    {
+                      "id": "panel-body",
+                      "type": "stack",
+                      "children": [
+                        {
+                          "id": "files",
+                          "type": "block",
+                          "content": {
+                            "mod": "files-material",
+                            "props": {
+                              "bare": true
+                            }
+                          }
+                        },
+                        {
+                          "id": "search",
+                          "type": "block",
+                          "content": {
+                            "mod": "files-material",
+                            "props": {
+                              "mode": "search",
+                              "bare": true
+                            }
+                          }
+                        },
+                        {
+                          "id": "changes",
+                          "type": "block",
+                          "content": {
+                            "mod": "studio-changes",
+                            "props": {
+                              "bare": true
+                            }
+                          }
+                        }
+                      ],
+                      "active": "files"
+                    }
+                  ],
+                  "size": {
+                    "px": 368
+                  },
+                  "min": 280,
+                  "max": 900,
+                  "hidden": true
+                },
+                {
+                  "id": "main-content",
+                  "type": "stack",
+                  "children": [
+                    {
+                      "id": "main",
+                      "type": "block",
+                      "background": "canvas",
+                      "content": {
+                        "tab": "active",
+                        "pane": {
+                          "header": {
+                            "content": {
+                              "mod": "workspace-pane-header"
+                            },
+                            "reveal": "always",
+                            "height": 30,
+                            "position": "top",
+                            "program_background": true
+                          },
+                          "background": "background",
+                          "border": {
+                            "width": 1,
+                            "color": "border"
+                          },
+                          "focus": {
+                            "width": 1,
+                            "color": "accent"
+                          },
+                          "corners": {
+                            "radii": [10, 10, 10, 10],
+                            "outside": "canvas"
+                          },
+                          "gap": 8,
+                          "lone": true
+                        }
+                      }
+                    },
+                    {
+                      "id": "file-preview",
+                      "type": "block",
+                      "content": {
+                        "mod": "files-material",
+                        "props": {
+                          "mode": "preview"
+                        }
+                      }
+                    },
+                    {
+                      "id": "diff-preview",
+                      "type": "block",
+                      "content": {
+                        "mod": "studio-changes",
+                        "props": {
+                          "mode": "preview"
+                        }
+                      }
+                    }
+                  ],
+                  "active": "main"
+                }
+              ],
+              "padding": 8,
+              "gap": 8
+            },
+            {
+              "id": "status",
+              "type": "block",
+              "content": {
+                "mod": "studio-workspace-status"
+              },
+              "size": {
+                "px": 28
+              }
+            }
+          ],
+          "resizable": false
+        },
+        {
+          "id": "sidebar",
+          "type": "column",
+          "children": [
+            {
+              "id": "sidebar-lists",
+              "type": "column",
+              "children": [
+                {
+                  "id": "spaces",
+                  "type": "block",
+                  "content": {
+                    "mod": "spaces-right"
+                  },
+                  "size": {
+                    "weight": 1
+                  },
+                  "min": 90
+                },
+                {
+                  "id": "agents",
+                  "type": "block",
+                  "content": {
+                    "mod": "agents-right"
+                  },
+                  "size": {
+                    "weight": 1
+                  },
+                  "min": 90
+                }
+              ]
+            },
+            {
+              "id": "sidebar-footer",
+              "type": "block",
+              "content": {
+                "mod": "workspace-chrome-settings",
+                "props": {
+                  "footer": true
+                }
+              },
+              "size": {
+                "px": 69
+              }
+            }
+          ],
+          "size": {
+            "px": 268
+          },
+          "min": 44,
+          "max": 480,
+          "background": "chrome",
+          "resizable": false
+        }
+      ]
+    }
+  ],
+  "background": "canvas",
+  "terminal_padding": [
+    14,
+    12
+  ],
+  "divider": {
+    "width": 1,
+    "color": "border"
+  },
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    16
+  ],
+  "theme": {
+    "light": "violet-paper",
+    "dark": "violet-studio-dark"
+  },
+  "resizable": false
+}

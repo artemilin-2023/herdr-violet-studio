@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="176" viewBox="0 0 320 176">
+  <rect width="320" height="176" fill="#19161f"/>
+  <rect x="5" y="5" width="310" height="166" rx="7" fill="#131518" stroke="#4a4055" stroke-width="2"/>
+
+  <!-- Window bar and session tabs -->
+  <path d="M12 6h296a6 6 0 0 1 6 6v17H6V12a6 6 0 0 1 6-6z" fill="#1b1b21"/>
+  <rect x="13" y="13" width="9" height="9" rx="2" fill="#a786dd"/>
+  <rect x="28" y="16" width="20" height="3" rx="1.5" fill="#bbb5c1"/>
+  <rect x="57" y="10" width="51" height="15" rx="4" fill="#392c4e"/>
+  <rect x="63" y="14" width="7" height="7" rx="2" fill="#bd9cf0"/>
+  <path d="M75 17.5h25m18 0h24" stroke="#b9adc6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112 13v9m38-9v9M278 17h6m12-3 6 6m0-6-6 6M158 17h8m-4-4v8" stroke="#797180" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6 29h308" stroke="#36323e"/>
+
+  <!-- Activity rail and Files -->
+  <path d="M27 30v125m53-102v102m193-125v125" stroke="#36323e"/>
+  <rect x="9" y="34" width="15" height="17" rx="4" fill="#392c4e"/>
+  <path d="M14 38h4l3 3v6h-7zM15 62l-3 3m7-7a4 4 0 1 1-8 0 4 4 0 0 1 8 0z" fill="none" stroke="#b59ace" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M35 61h23" stroke="#b6afbc" stroke-width="3" stroke-linecap="round"/>
+  <rect x="33" y="68" width="41" height="8" rx="2" fill="#1d1e25" stroke="#34313b"/>
+  <rect x="30" y="96" width="47" height="12" rx="3" fill="#30253e"/>
+  <path d="M34 88h9v5h-9zm4 11h6v6h-6zm0 13h6v6h-6zm-4 13h9v5h-9z" fill="#a893bc"/>
+  <path d="M48 90h19m0 12H48m0 13h14m-14 12h21" stroke="#8a8490" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- File tabs and terminal panes -->
+  <path d="M28 52h244" stroke="#36323e"/>
+  <rect x="31" y="34" width="42" height="14" rx="4" fill="#30253e"/>
+  <path d="M38 41h28m21 0h26m17 0h24" stroke="#b6afbc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78 37v8m43-8v8" stroke="#735697" stroke-opacity=".65"/>
+  <rect x="85" y="57" width="112" height="91" rx="6" fill="#17191d" stroke="#a681d4" stroke-width="1.6"/>
+  <rect x="203" y="57" width="64" height="91" rx="6" fill="#17191d" stroke="#47414e" stroke-width="1.4"/>
+  <path d="M86 72h110m8 0h62" stroke="#36323e"/>
+  <path d="M93 65h25m93 0h24" stroke="#a6a0af" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="m93 81 3 3-3 3m118-6 3 3-3 3m-118 37 3 3-3 3" fill="none" stroke="#a88adb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M102 84h37m5 0h24m-75 11h68m-68 10h49m78-21h30m-39 11h42m-42 10h29" stroke="#737a88" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M93 115h28m90 0h19" stroke="#6f9d89" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="102" y="123" width="4" height="7" rx="1" fill="#af8fe2"/>
+
+  <!-- Spaces, agents and status -->
+  <rect x="279" y="35" width="11" height="11" rx="3" fill="#389991"/>
+  <rect x="295" y="33" width="15" height="15" rx="4" fill="#392b51"/>
+  <rect x="297" y="35" width="11" height="11" rx="3" fill="#9878de"/>
+  <path d="M274 56h40m-40 41h40" stroke="#36323e"/>
+  <rect x="279" y="63" width="29" height="12" rx="4" fill="#30253e"/>
+  <path d="M284 69h10m-10 14h10m-10 24h17m-17 13h12" stroke="#9e95a8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="301" cy="69" r="2" fill="#b498e0"/>
+  <circle cx="301" cy="83" r="2" fill="#66616e"/>
+  <path d="M6 155h308" stroke="#36323e"/>
+  <path d="M14 163h17m7 0h26m219 0h20" stroke="#82798d" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

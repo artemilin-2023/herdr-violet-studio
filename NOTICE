@@ -1,0 +1,9 @@
+Violet Studio
+
+Violet Studio adapts Herdr App's layout and mod examples and contains modified copies of Herdr App configuration, JavaScript, and SVG assets.
+Upstream: https://github.com/herdrdev/herdr-app (Apache License 2.0).
+Copied or adapted Lucide-based icons retain their upstream notices in LICENSE-Lucide.txt.
+
+Material Icon Theme assets and mappings are from Material Extensions.
+Upstream: https://github.com/material-extensions/vscode-material-icon-theme
+The MIT license and copyright notice are in mods/files-material/LICENSE-material-icon-theme.txt.

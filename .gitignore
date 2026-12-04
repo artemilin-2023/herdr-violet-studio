@@ -1,0 +1,18 @@
+# Herdr-generated profile and editor files
+/layouts/.state/
+/shared.json
+/view.json
+/settings.json
+/seen.json
+/installed.json
+/window.json
+/windows.json
+/data/
+/frame/
+/herdr-app.sock
+*.error
+*.d.ts
+jsconfig.json
+rg.exe
+.DS_Store
+Thumbs.db
